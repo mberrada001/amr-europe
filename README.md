@@ -1,5 +1,5 @@
 AMR-AMC Dynamic Panel Analysis Pipeline
-Contact: Mehdi Berrada - mehdi.berrada.1@u-bordeaux.fr
+Contact: Mehdi Berrada
 
 1. Project Description
 This repository contains the R research script dedicated to analyzing the relationship between antimicrobial consumption (AMC) and antimicrobial resistance (AMR). The objective is to estimate the impact of human antibiotic consumption on resistance rates using a dynamic panel data approach.
